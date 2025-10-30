@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YouTube Home Page</title>
+  <link rel="stylesheet" href="youtube.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">YouTube</div>
+    <input type="text" placeholder="Search" class="search-bar" />
+    <div class="icons">
+      <i class="fa fa-bell"></i>
+      <i class="fa fa-user-circle"></i>
+    </div>
+  </header>
+
+  <div class="main-container">
+    <aside class="sidebar">
+      <ul>
+        <li>Home</li>
+        <li>Subscription</li>
+        <li>History</li>
+        <li>Watch Later</li>
+        <li>Liked Videos</li>
+      </ul>
+      <h3>Subscriptions</h3>
+      <ul>
+        <li>MrBeast</li>
+        <li>Corridor Crew</li>
+        <li>Web Dev Simplified</li>
+        <li>Benny Productions</li>
+      </ul>
+    </aside>
+
+    <main class="video-section">
+      <div class="filters">
+        <button class="active">All</button>
+        <button>UI Design</button>
+        <button>Gaming</button>
+        <button>Superheroes</button>
+        <button>Web Dev</button>
+        <button>JavaScript</button>
+      </div>
+
+      <div class="videos">
+        <div class="video-card">
+          <img src="https://img.youtube.com/vi/abcd1/0.jpg" alt="thumbnail" />
+          <h4>I’m Not Good Enough — Are You?</h4>
+          <p>by Hypecontent • 6.2M views</p>
+        </div>
+
+        <div class="video-card">
+          <img src="https://img.youtube.com/vi/abcd2/0.jpg" alt="thumbnail" />
+          <h4>Photoshopping Your Drawings</h4>
+          <p>by Benny Productions • 1.3M views</p>
+        </div>
+
+        <div class="video-card">
+          <img src="https://img.youtube.com/vi/abcd3/0.jpg" alt="thumbnail" />
+          <h4>VFX Artists React</h4>
+          <p>by Corridor Crew • 5.3M views</p>
+        </div>
+
+        <div class="video-card">
+          <img src="https://img.youtube.com/vi/abcd4/0.jpg" alt="thumbnail" />
+          <h4>$456,000 Squid Game in Real Life</h4>
+          <p>by MrBeast • 8.4M views</p>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="youtube.js"></script>
+  <script src="https://kit.fontawesome.com/a076d05399.js"></script>
+</body>
+</html>
